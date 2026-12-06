@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GemaLocs | Hair Salon in Nairobi</title>
+  <meta name="description" content="GemaLocs is a hair salon in KFA,Membe tayari, Mombasa. Request an appointment online.">
+  <link rel="icon" type="image/png" href="images/gemalocs-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/gemalocs-header.png" alt="GemaLocs home" width="751" height="166">
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">
+        <img class="hero-logo" src="images/gemalocs-logo.png" alt="GemaLocs" width="970" height="660">  
+        </h1>
+        <p class="lead">Hair · Beauty · Confidence</p>
+        <p>A hair salon in mwembe tayari, Mombasa.</p>
+        <a class="btn" href="#contact">Book an appointment</a>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Our services</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3>[SERVICE 1]</h3>
+            <p>[Short description]</p>
+            <p class="price">From KES [PRICE]</p>
+          </li>
+          <li class="card">
+            <h3>[SERVICE 2]</h3>
+            <p>[Short description]</p>
+            <p class="price">From KES [PRICE]</p>
+          </li>
+          <li class="card">
+            <h3>[SERVICE 3]</h3>
+            <p>[Short description]</p>
+            <p class="price">From KES [PRICE]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About us</h2>
+        <p>GemaLocs is a hair and beauty salon in mwembe tayari, Mombasa. We look after locs, Sisterlocs, braids and natural hair styling for women, men and children. Our goal is simple: you leave feeling confident. Every visit starts with a conversation.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact and hours</h2>
+        <address>
+          <p><strong>GemaLocs</strong> </p>
+          <p>KFA, mwembe tayari, Mombasa, Kenya</p>
+          <p>Phone: <a href="tel:+254743554476">0743 554 476</a></p>
+          <p>Email: <a href="mailto:gemalocs001@gmail.com">gemalocs001@gmail.com</a></p>
+        </address>
+
+        <h3>Opening hours</h3>
+        <p>[Mon to Sun: 8:00 am to 11:00 pm]<br></p>
+
+       <h3 id="booking-title">Request an appointment</h3>
+<form class="booking-form" id="booking-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-labelledby="booking-title">
+  <p class="form-intro">Tell us what you would like and we will contact you to confirm a time. Fields marked <span class="req" aria-hidden="true">*</span> are required. This is a request, not a confirmed booking, until we contact you.</p>
+
+  <div class="field-row">
+    <div class="field">
+      <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+      <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+    </div>
+
+    <div class="field">
+      <label for="phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+      <input id="phone" name="phone" type="tel" placeholder="e.g. 0712 345 678" autocomplete="tel" inputmode="tel" required>
+    </div>
+  </div>
+
+  <div class="field-row">
+    <div class="field">
+      <label for="service">Service <span class="req" aria-hidden="true">*</span></label>
+      <select id="service" name="service" required>
+        <option value="">Choose a service</option>
+        <option>[SERVICE 1]</option>
+        <option>[SERVICE 2]</option>
+        <option>[SERVICE 3]</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="date">Preferred date <span class="req" aria-hidden="true">*</span></label>
+      <input id="date" name="preferred_date" type="date" required>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="message">Anything we should know? (optional)</label>
+    <textarea id="message" name="message" rows="4" placeholder="e.g. the style you want, or how long your hair is"></textarea>
+    <small>Please do not include medical details.</small>
+  </div>
+
+  <div class="hp" aria-hidden="true">
+    <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+  </div>
+
+  <div class="field consent">
+    <input id="consent" name="consent" type="checkbox" value="yes" required>
+    <label for="consent">I agree that GemaLocs may use my name and phone number to reply to this request. I understand my details are handled by service providers outside Kenya (Formspree and Google), as explained in the <a href="privacy.html">Privacy Policy</a>. <span class="req" aria-hidden="true">*</span></label>
+  </div>
+
+  <button class="btn" type="submit">Send booking request</button>
+  <p id="form-status" role="status" aria-live="polite"></p>
+</form> 
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 gemaLocs. </p>
+      <nav aria-label="Legal">
+        <ul class="footer-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="refunds.html">Refund Policy</a></li>
+          <li><a href="terms.html">Terms and Permissions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
